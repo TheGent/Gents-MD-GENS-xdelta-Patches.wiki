@@ -1,6 +1,10 @@
 Welcome to the Gents-MD-GENS-xdelta-Patches
 
-These patches are for games that suffer the Region Lock Screen on all Reegional Consoles.
+The patches comprise of manly Region Locked Fixes, but may also contain Region converts in the future.
+
+### Region Lock Screen
+
+These patches are for games that suffer the Region Lock Screen on all Regional Consoles.
 
 ![](https://segaretro.org/images/f/ff/NTSCJ_Only_MD.png)  ![](https://segaretro.org/images/c/cb/NTSCU_Only_MD.png)  ![](https://segaretro.org/images/5/5c/BodyCount_MD_PALOnly.png)
 
